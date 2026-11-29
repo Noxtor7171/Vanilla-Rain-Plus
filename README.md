@@ -1,4 +1,32 @@
 # Vanilla Rain+
+<img align="right" src="icon.png" alt="Vanilla Rain+" title="Vanilla Rain+" height="72" />
+
+## 📻 Notice board ##
+Support for 1.6.1-1.21.8 and 1.21.9-26.3. Horizon support is available! Have fun!
+#
+### A subtle visual enhancement for Minecraft's rain.
+
+Changes the rain particles to a cooler blue tone, creating a calmer and cleaner atmosphere while preserving the original animation and texture style.
+
+### Features:
+
+🌧️ Cooler rain particles
+
+💙 Subtle blue tint
+
+🎮 Vanilla-friendly visuals
+
+📦 Compatible with most resource packs
+
+### Comparison: 
+
+| Vanilla | Vanilla Rain+ |
+|:-------:|:-------------:|
+| ![Vanilla rain image](https://cdn.modrinth.com/data/EF0ZSTDR/images/b262b5ad476939c0a4c0abc0fc970f5c6d9b967f.png) | ![Vanilla Rain+ image](https://cdn.modrinth.com/data/EF0ZSTDR/images/0a909c13b21308ef3bbc031fef23162871beba18.png) |
+
+---
+
+## Repository notes
 
 Changes the rain color to a cooler blue tone for a cleaner and calmer atmosphere. The vanilla animation and texture style are preserved.
 
