@@ -2,9 +2,7 @@
 <img align="right" src="icon.png" alt="Vanilla Rain+" title="Vanilla Rain+" height="72" />
 
 ## 📻 Notice board ##
-Support for 1.6.1-1.21.8 and 1.21.9-26.3. Horizon support is available! Have fun!
-#
-### A subtle visual enhancement for Minecraft's rain.
+Support for 1.6.1-1.21.8 and 1.21.9-26.4. Have fun!
 
 Changes the rain particles to a cooler blue tone, creating a calmer and cleaner atmosphere while preserving the original animation and texture style.
 
